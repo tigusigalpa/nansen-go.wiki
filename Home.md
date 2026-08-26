@@ -23,7 +23,7 @@ Retries are opt-in. When you call `WithRetry`, the client automatically backs of
 | [Profiler](Profiler) | Current balances and DEX trade history for a wallet address. |
 | [Portfolio](Portfolio) | DeFi holdings for a wallet address. |
 | [Historical](Historical) | Backtesting endpoints for historical token flow and smart money balances. |
-| [Error Handling & Retries](Error-Handling) | How to inspect errors, use sentinels, and configure retries. |
+| [Error Handling & Retries](Error-Handling-&-Retries) | How to inspect errors, use sentinels, and configure retries. |
 | [Models & Pointers](Models-and-Pointers) | Typed constants, pointer helpers, and common request/response types. |
 
 ## Repository
