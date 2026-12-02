@@ -43,7 +43,7 @@ type SmartMoneyNetflowRequest struct {
 resp, err := client.SmartMoney.Netflow(ctx, &nansen.SmartMoneyNetflowRequest{
     Chains: []nansen.Chain{nansen.ChainSolana},
     Filters: &nansen.SmartMoneyNetflowFilters{
-        IncludeSmartMoneyLabels: []nansen.SmartMoneyLabel{nansen.LabelFund},
+        IncludeSmartMoneyLabels: []nansen.SmartMoneyLabel{nansen.LabelSmartTrader},
         IncludeStablecoins:      nansen.BoolPtr(false),
     },
     Pagination: &nansen.PaginationRequest{

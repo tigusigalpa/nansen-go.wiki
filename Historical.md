@@ -1,4 +1,4 @@
-The `Historical` service provides access to the backtesting endpoints under `/api/v1beta1/`. These endpoints return point-in-time data, making them suitable for historical analysis and strategy backtesting.
+The `Historical` service provides access to the backtesting endpoints under `/api/v1/` (stable since 2026-10-15; nansen-go used `/api/v1beta1/` before v1.2.1, and Nansen removes those aliases on 2027-01-13). These endpoints return point-in-time data, making them suitable for historical analysis and strategy backtesting.
 
 Access it via `client.Historical`.
 
@@ -6,7 +6,7 @@ Access it via `client.Historical`.
 
 `HistoricalTokenFlowSummary` returns temporally-correct token flow intelligence for a specific token and date range.
 
-**Endpoint:** `POST /api/v1beta1/tgm/historical-token-flow-summary`
+**Endpoint:** `POST /api/v1/tgm/historical-token-flow-summary`
 
 ### Request
 
@@ -47,7 +47,7 @@ The response fields mirror the live [Flow Intelligence](Token-God-Mode#flow-inte
 
 `HistoricalSmartMoneyTokenBalances` returns point-in-time smart money token balances as of a specific date.
 
-**Endpoint:** `POST /api/v1beta1/smart-money/historical-token-balances`
+**Endpoint:** `POST /api/v1/smart-money/historical-token-balances`
 
 ### Request
 
@@ -76,7 +76,7 @@ type SmartMoneyHistoricalTokenBalancesRequest struct {
 
 | Constant | Value |
 |---|---|
-| `HistoricalLabelFund` | `"Fund"` |
+| `HistoricalLabelFund` | `"Fund"` (valid for snapshots before 2026-09-09, when funds left the Smart Money cohort) |
 | `HistoricalLabelSmartTrader` | `"Smart Trader"` |
 | `HistoricalLabel30DSmartTrader` | `"30D Smart Trader"` |
 | `HistoricalLabel90DSmartTrader` | `"90D Smart Trader"` |

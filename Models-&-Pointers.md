@@ -68,7 +68,7 @@ The `SmartMoneyLabel` type is used to include or exclude specific smart money co
 
 | Constant | Value |
 |---|---|
-| `LabelFund` | `"Fund"` |
+| `LabelFund` | `"Fund"`. Deprecated since v1.2.1: funds left the Smart Money cohort on 2026-09-09, so it matches no wallets on current endpoints, and Nansen may reject it (smart-money holdings after 2026-12-22, elsewhere after 2027-01-27). Use `HistoricalLabelFund` for historical data. |
 | `LabelSmartTrader` | `"Smart Trader"` |
 | `Label30DSmartTrader` | `"30D Smart Trader"` |
 | `Label90DSmartTrader` | `"90D Smart Trader"` |

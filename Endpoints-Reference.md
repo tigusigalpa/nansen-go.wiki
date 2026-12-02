@@ -14,14 +14,14 @@ This page provides a quick reference of all Nansen API endpoints covered by **na
 | `POST` | `/api/v1/profiler/dex-trades` | `client.Profiler` | `AddressDEXTrades` |
 | `POST` | `/api/v1/portfolio/defi-holdings` | `client.Portfolio` | `DeFiHoldings` |
 
-## Beta API (v1beta1)
+## Historical API (v1)
 
-These endpoints are under the `Historical` service and are intended for backtesting and historical analysis. The `v1beta1` prefix indicates that the API contract may change.
+These endpoints are under the `Historical` service and are intended for backtesting and historical analysis. They are stable under `/api/v1/` since 2026-10-15; Nansen removes the former `/api/v1beta1/` aliases on 2027-01-13, and nansen-go uses `/api/v1/` since v1.2.1.
 
 | HTTP Method | Path | Service | Method |
 |---|---|---|---|
-| `POST` | `/api/v1beta1/tgm/historical-token-flow-summary` | `client.Historical` | `HistoricalTokenFlowSummary` |
-| `POST` | `/api/v1beta1/smart-money/historical-token-balances` | `client.Historical` | `HistoricalSmartMoneyTokenBalances` |
+| `POST` | `/api/v1/tgm/historical-token-flow-summary` | `client.Historical` | `HistoricalTokenFlowSummary` |
+| `POST` | `/api/v1/smart-money/historical-token-balances` | `client.Historical` | `HistoricalSmartMoneyTokenBalances` |
 
 ## Authentication
 

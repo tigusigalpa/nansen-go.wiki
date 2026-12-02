@@ -152,7 +152,9 @@ The `BuyOrSell` type accepts `nansen.Buy` (`"BUY"`) or `nansen.Sell` (`"SELL"`).
 
 **Sort fields (`TGMWhoBoughtSoldSortField`):**
 
-`bought_volume_usd`, `sold_volume_usd`, `token_trade_volume`, `trade_volume_usd`, `bought_token_volume`, `sold_token_volume`
+`bought_volume_usd`, `sold_volume_usd`, `token_trade_volume`, `trade_volume_usd`, `bought_token_volume`, `sold_token_volume`, `net_token_volume`, `net_volume_usd`
+
+Since 2026-10-30 Nansen reports total volume (bought plus sold) in `token_trade_volume` and `trade_volume_usd`; the net volume is in `net_token_volume` and `net_volume_usd` (response fields `NetTokenVolume` and `NetVolumeUSD`, filters of the same names, nansen-go v1.2.1 and later). Nansen sorts by `net_token_volume` descending by default.
 
 ### Example
 
